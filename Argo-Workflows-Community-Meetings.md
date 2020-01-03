@@ -1,0 +1,1 @@
+Second Wednesday of the month.
