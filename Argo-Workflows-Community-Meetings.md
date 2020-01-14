@@ -8,4 +8,4 @@ Argo Workflows v2.5 is the biggest release since v2.0 and includes 3 big new fea
 * Keep workflows around for a long time with **Workflow Archive** 
 * Brand new UI and API server with enhanced security and more features.
 
-[Join Meeting Using Zoom](https://zoom.us/j/284437230)
+[Join Meeting Using Zoom](https://zoom.us/j/284437230). Yes! It will be recorded! 🎥
