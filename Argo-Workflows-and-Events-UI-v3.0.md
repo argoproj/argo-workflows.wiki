@@ -12,7 +12,7 @@ Argo Workflows v3.0 will come with a new UI that now supports Argo Events, and w
 * Many small tweaks 
 * Lots of bugs fixed
 
-You can take ake a look around the [test environment](https://workflows.apps.argoproj.io/).
+You can take a look around the **[test environment](https://workflows.apps.argoproj.io/)**.
 
 If you want to run it yourself (safe for development and pre-production environments), update your image to `argoproj/argocli:latest`.
 
